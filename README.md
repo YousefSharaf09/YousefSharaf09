@@ -1,6 +1,6 @@
 # Hi, I'm Yousef Sharaf 👋
 
-**Full-Stack Software Developer** and Computer Science student at **Asia Pacific University (APU)** and **De Montfort University**.
+**Full-Stack Software Developer** and student at **Asia Pacific University (APU)** and **De Montfort University**.
 
 I like building complete applications from the ground up: clean object-oriented design, well-organised data layers, and programs that are easy to read and extend.
 
@@ -36,6 +36,6 @@ I like building complete applications from the ground up: clean object-oriented 
 
 ### 🌱 Currently
 
-- Studying Computer Science at APU and De Montfort University
+- Studying at APU and De Montfort University
 - Building projects in C++, C#/.NET and Python
 - Open to **internship opportunities**
