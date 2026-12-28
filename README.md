@@ -31,6 +31,7 @@ I like building complete applications from the ground up: clean object-oriented 
 |---|---|---|
 | [**Bank Management System**](https://github.com/YousefSharaf09/bank-management-system-cpp-V1.2) | Console banking system: client accounts, deposits, withdrawals, transfers with a full log, and staff users with bitmask permissions. | C++, OOP |
 | [**PulseFit Studio**](https://github.com/YousefSharaf09/pulsefit-studio) | Fitness studio management system with five user roles, class booking with an automatic waitlist, payments, and maintenance tracking. | Python |
+| [**Date Library**](https://github.com/YousefSharaf09/date-library-cpp) | Date library written from scratch: date arithmetic, comparisons, calendars, business days and overlapping periods. | C++, OOP |
 | [**C++ Practice**](https://github.com/YousefSharaf09/cpp-practice) | 150+ problem-solving programs, from fundamentals to date algorithms, plus small console games. | C++ |
 
 ---
